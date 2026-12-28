@@ -1,0 +1,9 @@
+data/
+out/
+.private/
+*.csv
+*.duckdb
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
